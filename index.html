@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="searchBar">
+        <input id="cityInput" type="text" placeholder="Enter city name" />
+        <button id="searchBtn">🔍</button>
+      </div>
+
+      <div class="cardSection">
+        <span id="cityName"></span>
+        <span id="countryName"></span>
+        <hr />
+        <div class="weatherMain">
+          <img id="weatherIcon" src="" alt="" />
+          <div class="weatherInfo">
+            <span id="tempValue"></span>
+            <span id="weatherDesc"></span>
+          </div>
+          <p id="message"></p>
+        </div>
+
+        <div class="card2">
+          <div class="card2-1">
+            <span id="humidityValue"></span>
+            <span>Humidity</span>
+          </div>
+          <div class="card2-2">
+            <span id="windValue"></span>
+            <span>wind</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
